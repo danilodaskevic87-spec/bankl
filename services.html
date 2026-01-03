@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Послуги</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<style>
+body{font-family:Arial;background:#020617;color:#fff;padding:20px}
+.box{max-width:420px;margin:auto;background:#020617;padding:20px;border-radius:16px}
+.badge{display:inline-block;padding:4px 10px;border-radius:10px;font-size:12px;margin-bottom:8px}
+.vip{background:#facc15;color:#000}
+.admin{background:#ef4444}
+button,input{width:100%;padding:12px;margin-top:8px;border-radius:10px;border:none}
+button{background:#22c55e;font-weight:bold}
+input{background:#0f172a;color:#fff}
+</style>
+</head>
+<body>
+<div class="box">
+<div id="roleBadge"></div>
+<p>Баланс: <b><span id="balance">0</span></b> грн</p>
+
+<button onclick="buy(5)">🍬 Цукерка – 5</button>
+<button onclick="buy(3)">💧 Вода – 3</button>
+
+<h3>🌲 Купити ліснички</h3>
+<input id="qty" type="number" min="1" value="1" oninput="calcSum()">
+<p>Сума: <b><span id="sum">0.30</span></b> грн</p>
+<button onclick="payLis()">Оплатити через Privat24</button>
+
+<button onclick="location.href='vip.html'">👑 VIP</button>
+<button onclick="logout()">🚪 Вийти</button>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
